@@ -1,0 +1,3 @@
+# Pengenalan Google Maps
+
+Google Maps adalah sebuah layanan peta berbasis web dari Google yang menyediakan beberapa informasi geografi. Google Maps memiliki Javascript API yang dapat digunakan untuk melakukan "customize" dan menampilkan peta di halaman web anda. Tutorial ini menjelaskan tetang Google Maps API (Application Programming Interface), yaitu tentang cara mengintegrasikan Google Maps dalam halaman web anda.
